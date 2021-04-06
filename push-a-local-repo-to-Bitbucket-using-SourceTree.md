@@ -11,8 +11,8 @@ Get Repo URL
 Add Remote Using CLI
 * cd /path/to/my/repo
 * git remote add origin https://bitbucket.org/<username>/<reponame>.git
-  if shown error - Fatal: remote origin already exists 
-  git remote set-url origin https://github.com/your/repository
+>   if shown error - Fatal: remote origin already exists 
+>   git remote set-url origin https://github.com/your/repository
 
 * git push -u origin --all
 
